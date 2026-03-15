@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>TicTacToe</title>
+    <link rel="stylesheet" href="styles/tictactoe.css" type="text/css">
+    <link rel="stylesheet" href="styles/dark-mode-toggle.css" type="text/css">
+</head>
+
+<body>
+    <input type="checkbox" id="show-help-dialog" value="false" style="display:none;">
+    <div id="body">
+        <div id="tictactoe-header">
+            <h1>Jogo da velha</h1>
+            <div class="buttons">
+                <button class="button" id="tttctrl__restart" title="Start a new game">Restart</button>
+            </div>
+        </div>
+        <div id="tictactoe-stats">
+            <div id="ttts__x" data-value="0" title="cross wins"></div>
+            <div id="ttts__o" data-value="0" title="circle wins"></div>
+            <div id="ttts__draw" data-value="0" title="draws"></div>
+            <button class="button" id="tttctrl__reset-stats" title="Reset Win Stats">R</button>
+        </div>
+        <div id="tictactoe-advisor" data-advisor="empty">
+            <div class="ttta__x-won"><span>Eu Ganhei! <br>Por causa disso você tem que me passar o seu número.</span>
+            </div>
+            <div class="ttta__x-won-comp"><span>Eu Ganhei! <br>Por causa disso você tem que me passar o seu
+                    número.</span>
+            </div>
+            <div class="ttta__x-turn"><span>Minha vez</span></div>
+            <div class="ttta__x-turn-switch"><span>Minha vez</span><button class="button" id="tttctrl__switch"
+                    title="Play as Circle (o)"></button></div>
+            <div class="ttta__x-turn-comp"><span>Minha vez</span></div>
+            <div class="ttta__o-won"><span>Você ganhou!<br>Eu ainda coloquei alguns quadrados fantasmas para
+                    roubar,<br>mas ainda assim não fui páreo para as suas habilidades...<br>Enfim, pode me passar o
+                    seu número?</span></div>
+            <div class="ttta__o-won-comp"><span>Você ganhou!<br>Eu ainda coloquei alguns quadrados fantasmas para
+                    roubar,<br>mas ainda assim não fui páreo para as suas habilidades...<br><br>Enfim, pode me passar o
+                    seu número?</span></div>
+            <div class="ttta__o-turn"><span>Sua vez</span></div>
+            <div class="ttta__o-turn-comp"><span>Sua vez</span></div>
+            <div class="ttta__draw"><span>Empatou!<br>Vamos de novo? Tem uma surpresa pra quando alguém ganhar.</span>
+            </div>
+            <noscript>JS is required to run this game!</noscript>
+        </div>
+        <div id="tictactoe" data-active-player="empty">
+
+            <div class="tictactoe__row">
+                <button id="tttf__1" class="ghost"></button>
+                <button id="tttf__2" class="ghost"></button>
+                <button id="tttf__3" class="ghost"></button>
+                <button id="tttf__4" class="ghost"></button>
+                <button id="tttf__5" class="ghost"></button>
+            </div>
+
+            <div id="tictactoe2">
+                <!-- row 1 -->
+                <div class="tictactoe__row">
+                    <button id="tttf__6" class="ghost"></button>
+                    <button id="tttf__7"></button>
+                    <button id="tttf__8"></button>
+                    <button id="tttf__9"></button>
+                    <button id="tttf__10" class="ghost"></button>
+                </div>
+
+                <!-- row 2 -->
+                <div class="tictactoe__row">
+                    <button id="tttf__11" class="ghost"></button>
+                    <button id="tttf__12"></button>
+                    <button id="tttf__13"></button>
+                    <button id="tttf__14"></button>
+                    <button id="tttf__15" class="ghost"></button>
+                </div>
+
+                <!-- row 3 -->
+                <div class="tictactoe__row">
+                    <button id="tttf__16" class="ghost"></button>
+                    <button id="tttf__17"></button>
+                    <button id="tttf__18"></button>
+                    <button id="tttf__19"></button>
+                    <button id="tttf__20" class="ghost"></button>
+                </div>
+            </div>
+
+            <div class="tictactoe__row">
+                <button id="tttf__21" class="ghost"></button>
+                <button id="tttf__22" class="ghost"></button>
+                <button id="tttf__23" class="ghost"></button>
+                <button id="tttf__24" class="ghost"></button>
+                <button id="tttf__25" class="ghost"></button>
+            </div>
+
+        </div>
+    </div>
+    <script src="scripts/DarkModeToggle.js"></script>
+    <script src="scripts/TicTacToe.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>
